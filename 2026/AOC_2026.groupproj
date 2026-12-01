@@ -1,0 +1,36 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{AB83A935-971E-4EC2-8846-1E2ED533314D}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Day 1\AOC_2026_Day1.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="AOC_2026_Day1">
+        <MSBuild Projects="Day 1\AOC_2026_Day1.dproj"/>
+    </Target>
+    <Target Name="AOC_2026_Day1:Clean">
+        <MSBuild Projects="Day 1\AOC_2026_Day1.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="AOC_2026_Day1:Make">
+        <MSBuild Projects="Day 1\AOC_2026_Day1.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="AOC_2026_Day1"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="AOC_2026_Day1:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="AOC_2026_Day1:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>
